@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>M05.Oop</RootNamespace>
+  </PropertyGroup>
+
+  <!-- Error examples are shown on the slides. They are NOT compiled,
+       so the project still builds. Open them to see the error. -->
+  <ItemGroup>
+    <Compile Remove="ErrorExamples\**" />
+    <None Include="ErrorExamples\**" />
+  </ItemGroup>
+
+</Project>
